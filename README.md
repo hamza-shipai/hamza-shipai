@@ -109,6 +109,6 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Hamza1997Nazir&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=hamza-shipai&theme=tokyonight&hide_border=true" />
 
 </div>
