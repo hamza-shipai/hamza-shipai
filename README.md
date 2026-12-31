@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Hamza+Nazir;Staff+Software+Engineer;Full+Stack+%26+Generative+AI;Building+LLM+apps+that+ship+to+production" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Hamza+Nazir;Software+Engineer;Full+Stack+%26+Generative+AI;Building+LLM+apps+that+ship+to+production" alt="Typing SVG" />
 
 <a href="https://www.linkedin.com/in/hamza-nazir-910214192"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:hamza40nazir@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -27,8 +27,6 @@
 [![GPT-4](https://img.shields.io/badge/GPT--4-412991?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com)
 [![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=for-the-badge&logo=openai&logoColor=white)](https://azure.microsoft.com/en-us/products/ai-services/openai-service)
 [![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://www.anthropic.com/claude)
-[![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://www.langchain.com)
-[![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://www.langchain.com/langgraph)
 [![RAG](https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&logo=databricks&logoColor=white)](https://www.databricks.com/glossary/retrieval-augmented-generation-rag)
 [![pgvector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://github.com/pgvector/pgvector)
 
@@ -97,7 +95,7 @@
 </td>
 <td valign="middle" width="45%" align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=1500&color=2F81F7&multiline=true&repeat=true&width=400&height=160&lines=const+hamza+%3D+%7B;%C2%A0%C2%A0role%3A+%22Staff+Engineer%22%2C;%C2%A0%C2%A0stack%3A+%5B%22React%22%2C+%22Node%22%2C+%22Python%22%5D%2C;%C2%A0%C2%A0ai%3A+%5B%22GPT-4%22%2C+%22RAG%22%2C+%22LangChain%22%5D%2C;%C2%A0%C2%A0status%3A+%22Shipping+%F0%9F%9A%80%22;%7D%3B" alt="Code" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=1500&color=2F81F7&multiline=true&repeat=true&width=400&height=160&lines=const+hamza+%3D+%7B;%C2%A0%C2%A0role%3A+%22Software+Engineer%22%2C;%C2%A0%C2%A0stack%3A+%5B%22React%22%2C+%22Node%22%2C+%22Python%22%5D%2C;%C2%A0%C2%A0ai%3A+%5B%22GPT-4%22%2C+%22RAG%22%2C+%22Claude%22%5D%2C;%C2%A0%C2%A0status%3A+%22Shipping+%F0%9F%9A%80%22;%7D%3B" alt="Code" />
 
 </td>
 </tr>
